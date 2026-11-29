@@ -1,3 +1,5 @@
+<img src="banner.png" width="100%" alt="Full Stack Development, UI/UX, AI and Automation" />
+ 
  <!-- ═════════════════════ ANIMATED HERO ═════════════════════ -->
 
 <p align="center">
