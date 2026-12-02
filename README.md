@@ -51,7 +51,6 @@ const samroz = {
 | Full-stack engineering | Expanded into APIs, databases, authentication and backend architecture |
 | AI & automation | Began exploring AI agents, RAG, LLM integrations, voice AI and n8n |
 | 2026 | Completed the BS Computer Science chapter |
-| AlphaElefant | Began the journey as Co-Founder, working across digital products and technology |
 
 ---
 
